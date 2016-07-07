@@ -1,4 +1,4 @@
-![Observatorio de la Juventud](https://www.facebook.com/photo.php?fbid=990164384365440&set=gm.160817240997891&type=3&theater)
+![Observatorio de la Juventud](https://www.facebook.com/photo.php?fbid=1170798962959832&set=gm.533224123529398&type=3&theater)
 
 # Bienvenidos a la Wiki de YouthLACIGF-Dando-forma-a-Internet-historia-y-futuro!
 
